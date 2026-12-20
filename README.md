@@ -9,7 +9,7 @@ I work with data modeling, process automation, integration of multiple sources, 
 I'm quite easygoing, communicative, and curious, so if you need something and think I might be able to help....
 
 <h3 align="left">Let's chat!</h3>
-<p> - LinkedIn: www.linkedin.com/in/kaue-melo-99121b1bb/</p>
+<p> - LinkedIn: <a href="https://www.linkedin.com/in/kaue-melo-data/">www.linkedin.com/in/kaue-melo-data</a></p>
 <p> - E-mail: kaueyuji@gmail.com </p>
 
 <h3 align="left">Languages and Tools:</h3>
